@@ -25,8 +25,8 @@ title: "Projects"
   <span style="display: inline-block; transform: rotate(-45deg);">→</span></a><sup style="color: #c62828; font-size: 11px; font-weight: bold; margin-left: 3px;">NEW</sup>
 <a href="https://hssharadga.github.io/assets/IEEE-TPEC26.pdf" target="_blank">IEEE-TPEC26
   <span style="display: inline-block; transform: rotate(-45deg);">→</span></a>
-  <a href="https://hssharadga.github.io/assets/IEEE-SmartGridComm26.pdf" target="_blank">IEEE-SmartGrid26
-  <span style="display: inline-block; transform: rotate(-45deg);">→</span></a>
+<a href="https://hssharadga.github.io/assets/IEEE_TIA2.pdf" target="_blank">IEEE Transactions
+  <span style="display: inline-block; transform: rotate(-45deg);">→</span></a><sup style="color: #c62828; font-size: 11px; font-weight: bold; margin-left: 3px; margin-right: 8px;">NEW</sup>
 
 
 <hr style="margin: 20px 0;">
