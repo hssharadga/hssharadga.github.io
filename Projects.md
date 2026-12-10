@@ -13,6 +13,7 @@ title: "Projects"
   <span style="display: inline-block; transform: rotate(-45deg);">→</span></a>
 <a href="https://hssharadga.github.io/assets/IEEE_TPEC.pdf" target="_blank">IEEE-TPEC
   <span style="display: inline-block; transform: rotate(-45deg);">→</span></a>
+  <span style="color: #e53935; font-size: 10px; font-weight: bold;">NEW</span>
   
 
 <div style="text-align: left;">
